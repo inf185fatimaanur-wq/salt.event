@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>salt.forevent | من نحن</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="container header-center">
+        <a href="index.html" class="logo">salt.forevent</a>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="about.html" class="active">من نحن</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h1>من نحن</h1>
+            <p>تأسست <strong>salt.forevent</strong> في مدينة الحلة لتكون الوجهة الأولى في تنظيم وتنسيق الأعراس، الخطوبة، والمناسبات الخاصة بأسلوب عصري يجمع بين الأناقة والدقة.</p>
+            <img src="images/picture1.jpeg" alt="أعمال شركة salt.forevent لتجهيز الأعراس">
+            <h2>رسالتنا ورؤيتنا</h2>
+            <p><strong>رسالتنا:</strong> تحويل أحلام عملائنا إلى واقع ملموس عبر الاهتمام بأدق تفاصيل الديكور والورود والضيافة.</p>
+            <p><strong>رؤيتنا:</strong> أن نكون العلامة الرائدة والأكثر ثقة في مجال إدارة وتصميم الفعاليات في محافظة بابل والعراق.</p>
+        </section>
+
+        <section class="card">
+            <h2>باقات التجهيز وحاسبة التكلفة التقديرية</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>الباقة</th>
+                        <th>التفاصيل المشمولة</th>
+                        <th>السعر التقريبي</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>الباقة الفضية</td>
+                        <td>مسكة عروس + تنسيق طاولة استقبال</td>
+                        <td>250,000 د.ع</td>
+                    </tr>
+                    <tr>
+                        <td>الباقة الذهبية</td>
+                        <td>كوشة عروس + ممر ورد + مسكة</td>
+                        <td>750,000 د.ع</td>
+                    </tr>
+                    <tr>
+                        <td>الباقة الملكية</td>
+                        <td>تجهيز القاعة بالكامل + إضاءة + إدارة الحفل</td>
+                        <td>1,500,000 د.ع</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <label for="packageSelect">اختر الباقة لحساب السعر:</label>
+            <select id="packageSelect">
+                <option value="250000">الباقة الفضية (250,000 د.ع)</option>
+                <option value="750000">الباقة الذهبية (750,000 د.ع)</option>
+                <option value="1500000">الباقة الملكية (1,500,000 د.ع)</option>
+            </select>
+
+            <label for="guestCount">عدد الضيوف المتوقع:</label>
+            <input type="number" id="guestCount" value="100" min="20" max="1000">
+
+            <button type="button" class="btn" id="calcBtn">احسب التكلفة التقديرية</button>
+            <p id="calcResult" style="margin-top: 1rem; font-weight: bold;"></p>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2026 salt.forevent - الحلة. جميع الحقوق محفوظة.</p></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

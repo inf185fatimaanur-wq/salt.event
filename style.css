@@ -1,0 +1,40 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Tahoma, Arial, sans-serif; font-size: 1rem; background: #FAF8F5; color: #2C2520; line-height: 1.6; }
+img { max-width: 100%; width: 100%; height: 360px; object-fit: cover; display: block; border-radius: 0.4rem; margin-bottom: 0.8rem; }
+.container { width: 90%; max-width: 1100px; margin: 1.5rem auto; }
+
+/* الهيدر: توسيط العنوان في منتصف الشريط */
+header { background: #2C2520; padding: 1rem 1.2rem; border-radius: 0.4rem; }
+.header-center { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.8rem; }
+.logo { color: #E5C39C; font-size: 1.8rem; font-weight: bold; text-decoration: none; }
+nav a:link, nav a:visited { color: #FFF; text-decoration: none; padding: 0.4rem 0.8rem; border-radius: 0.3rem; display: inline-block; }
+nav a:hover, nav a:active, nav a.active { background: #8C6239; }
+
+/* الواجهة والأزرار */
+.hero { background: #3E332B; color: #FFF; text-align: center; padding: 4rem 1.2rem; }
+.hero h1 { color: #F3DEC5; margin-bottom: 0.8rem; font-size: 2rem; }
+.btn { display: inline-block; background: #8C6239; color: #FFF; padding: 0.7rem 1.4rem; border: none; border-radius: 0.3rem; text-decoration: none; cursor: pointer; margin-top: 0.8rem; }
+.btn:hover { background: #6E4B2A; }
+
+/* الشبكة: 3 أعمدة وصفين (6 كاردات) */
+h1, h2 { color: #8C6239; margin: 1rem 0; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.grid-contact { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
+.card { background: #FFF; border: 1px solid #DDD; padding: 1rem; border-radius: 0.4rem; margin-bottom: 1rem; }
+.card p { margin-bottom: 0.6rem; }
+
+/* الجدول والنموذج */
+table { width: 100%; border-collapse: collapse; background: #FFF; margin-bottom: 1.2rem; }
+th, td { border: 1px solid #CCC; padding: 0.7rem; text-align: right; }
+th { background: #2C2520; color: #FFF; }
+tr:nth-child(even) { background: #F4EFEA; }
+tr:hover { background: #EAE0D5; }
+label { display: block; margin-top: 0.7rem; font-weight: bold; }
+input, textarea, select { width: 100%; padding: 0.5rem; margin-top: 0.3rem; border: 1px solid #AAA; border-radius: 0.3rem; }
+.feedback-msg { margin-top: 0.8rem; font-weight: bold; }
+
+footer { background: #2C2520; color: #E5C39C; text-align: center; padding: 1rem; margin-top: 2.5rem; }
+
+@media (max-width: 768px) {
+    .grid, .grid-contact { grid-template-columns: 1fr; }
+}
